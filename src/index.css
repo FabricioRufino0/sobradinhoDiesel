@@ -198,6 +198,16 @@ section[id] { scroll-margin-top: 5rem; }
 .contact-card { border: 1px solid var(--border); border-radius: 1rem; background: var(--card); box-shadow: 0 18px 42px -34px rgb(20 43 58 / 40%); }
 .contact-card[id] { scroll-margin-top: 6rem; }
 .contact-card h3 { font-size: 1.7rem; letter-spacing: .02em; }
+.footer-grid { display: grid; gap: 1.5rem; padding-block: 2rem; color: rgb(255 255 255 / 84%); }
+.footer-grid h2 { margin-bottom: .75rem; color: var(--signal); font: 800 1.35rem/1.1 var(--font-heading); text-transform: uppercase; letter-spacing: .025em; }
+.footer-grid a { display: flex; align-items: center; gap: .5rem; width: fit-content; min-height: 2.5rem; }
+footer a:focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; }
+@media (min-width: 640px) {
+  .footer-grid { grid-template-columns: repeat(2, 1fr); padding-block: 3rem; }
+}
+@media (min-width: 960px) {
+  .footer-grid { grid-template-columns: 1fr 1fr 1fr auto; }
+}
 .footer-logo { width: 10rem; height: 10rem; filter: brightness(0) invert(1); }
 
 .nav-link, .mobile-nav-link, .hero a, .service-card a, .parts-teaser a, .contact-card a, footer a { transition: color .2s ease, background-color .2s ease, border-color .2s ease, transform .2s ease, box-shadow .2s ease; }

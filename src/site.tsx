@@ -1,5 +1,5 @@
 import { useState } from "react"
-import { ArrowDown, ArrowUpRight, MapPin, Menu } from "lucide-react"
+import { ArrowDown, ArrowUp, Phone, ArrowUpRight, MapPin, Menu } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { buttonVariants } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
@@ -43,7 +43,7 @@ function SiteHeader() {
     { label: "Contato", href: "#contato" },
   ]
 
-  return <header className="site-header" id="inicio">
+  return <header className="site-header">
     <div className="wrap flex h-full items-center gap-5">
       <a className="brand-link" href="/" aria-label="Sobradinho Injeção Diesel, página inicial">
         <span className="brand-symbol" aria-hidden="true" />
@@ -72,11 +72,30 @@ function SiteHeader() {
 
 function SiteFooter() {
   return <footer className="bg-brand-ink text-white">
-    <div className="wrap grid items-center gap-6 py-8 sm:grid-cols-[1fr_auto] lg:grid-cols-[1fr_auto_auto_auto]">
-      <a href="/" aria-label="Sobradinho Injeção Diesel, página inicial" className="w-fit"><img className="footer-logo" src="/assets/logo-sobradinho-transparente.png" alt="Sobradinho Injeção Diesel" width="160" height="160" /></a>
-      <p className="text-sm text-white/65">Sobradinho, Distrito Federal</p>
-      <a href="#inicio" className="text-sm font-bold text-white/80 hover:text-white">Voltar ao topo</a>
-      <small className="text-xs text-white/55">© {new Date().getFullYear()} Sobradinho Injeção Diesel.</small>
+    <div className="wrap">
+      <div className="footer-grid">
+        <a href="/" aria-label="Sobradinho Injeção Diesel, página inicial" className="w-fit"><img className="footer-logo" src="/assets/logo-sobradinho-transparente.png" alt="Sobradinho Injeção Diesel" width="160" height="160" /></a>
+        <nav aria-label="Navegação do rodapé">
+          <h2>Navegação</h2>
+          <a href="#servicos">Serviços de reparo</a>
+          <a href="#pecas">Bicos à venda</a>
+          <a href="#duvidas">Dúvidas frequentes</a>
+        </nav>
+        <div>
+          <h2>Atendimento</h2>
+          <a href="tel:+5561981620367"><Phone size={18} aria-hidden="true" />(61) 98162-0367</a>
+          <a href={askGeneral} target="_blank" rel="noopener noreferrer"><WhatsAppIcon />WhatsApp<ArrowUpRight size={16} aria-hidden="true" /></a>
+        </div>
+        <div>
+          <h2>Oficina em Sobradinho</h2>
+          <address className="not-italic">Setor de Expansão Econômica, Q 1 - DNOCS<br />Brasília - DF, 73000-000</address>
+          <a href={mapsRoute} target="_blank" rel="noopener noreferrer" className="mt-2 font-bold"><MapPin size={18} aria-hidden="true" />Traçar rota<ArrowUpRight size={16} aria-hidden="true" /></a>
+        </div>
+      </div>
+      <div className="flex flex-wrap items-center justify-between gap-x-6 border-t border-white/20 pt-4 pb-20 text-sm sm:pb-5 sm:pr-52">
+        <small className="text-sm text-white/75">© {new Date().getFullYear()} Sobradinho Injeção Diesel</small>
+        <a href="#inicio" className="inline-flex min-h-11 items-center gap-2 font-bold">Voltar ao topo<ArrowUp size={18} className="text-signal" aria-hidden="true" /></a>
+      </div>
     </div>
   </footer>
 }
@@ -95,7 +114,7 @@ function ServiceCard({ title, description, href, icon }: { title: string; descri
 }
 
 export function HomePage() {
-  return <>
+  return <div id="inicio">
     <a href="#conteudo" className="skip-link">Ir para o conteúdo</a>
     <SiteHeader />
     <main id="conteudo">
@@ -193,5 +212,5 @@ export function HomePage() {
     </main>
     <SiteFooter />
     <CookieConsent />
-  </>
+  </div>
 }
