@@ -202,6 +202,16 @@ section[id] { scroll-margin-top: 5rem; }
 .footer-grid h2 { margin-bottom: .75rem; color: var(--signal); font: 800 1.35rem/1.1 var(--font-heading); text-transform: uppercase; letter-spacing: .025em; }
 .footer-grid a { display: flex; align-items: center; gap: .5rem; width: fit-content; min-height: 2.5rem; }
 footer a:focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; }
+@media (width < 640px) {
+  .footer-grid { gap: 0; padding-block: 1.25rem 0; text-align: center; }
+  .footer-grid a { min-height: 2.75rem; margin-inline: auto; }
+  .footer-grid .footer-logo { width: 8rem; height: 8rem; }
+  .footer-grid > :is(nav, div) { padding-block: 1.25rem; }
+  .footer-grid > div { border-top: 1px solid rgb(255 255 255 / 20%); }
+  .footer-grid h2 { margin-bottom: .5rem; }
+  .footer-grid address { max-width: 29ch; margin-inline: auto; text-wrap: balance; }
+  .footer-grid + div { flex-direction: column; text-align: center; }
+}
 @media (min-width: 640px) {
   .footer-grid { grid-template-columns: repeat(2, 1fr); padding-block: 3rem; }
 }
