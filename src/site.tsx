@@ -122,12 +122,11 @@ export function HomePage() {
         <img className="hero-backdrop" src="/assets/picapes-modelos-diesel.webp" alt="" width="320" height="180" fetchPriority="high" />
         <div className="wrap hero-shell">
           <div className="hero-copy">
-            <p className="overline text-signal">INJEÇÃO DIESEL · SOBRADINHO, DF</p>
             <h1 id="hero-title">Reparo de bicos e bombas diesel</h1>
             <p className="hero-lead">Avaliamos sua peça e mostramos o resultado antes de qualquer reparo.</p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href={askService} target="_blank" rel="noopener noreferrer" className={cn(buttonVariants({ size: "lg" }), "hero-primary")}><WhatsAppIcon /> Solicitar atendimento <span className="sr-only"> pelo WhatsApp</span></a>
-              <a href="#pecas" className="hero-link">Bicos à venda <ArrowUpRight aria-hidden="true" /></a>
+              <a href="#pecas" className="hero-link liquid-button">Bicos à venda <ArrowUpRight aria-hidden="true" /></a>
             </div>
           </div>
           <div className="hero-bottom">
@@ -175,7 +174,7 @@ export function HomePage() {
       <section className="section-pad bg-muted/40" id="duvidas" aria-labelledby="faq-title">
         <div className="wrap">
           <div className="section-intro">
-            <div><p className="overline text-primary">PERGUNTAS FREQUENTES</p><h2 id="faq-title">Dúvidas sobre reparos diesel</h2></div>
+            <div><h2 id="faq-title">Dúvidas sobre reparos diesel</h2></div>
             <p>Veja como funciona a avaliação e quais informações ajudam a consultar o atendimento da oficina.</p>
           </div>
           <div className="grid gap-4 md:grid-cols-2">
@@ -205,7 +204,7 @@ export function HomePage() {
 
       <section className="section-pad bg-muted/40" id="contato" aria-labelledby="contact-title">
         <div className="wrap grid items-start gap-10 lg:grid-cols-2 lg:gap-20">
-          <div><p className="overline text-primary">CONTATO E LOCALIZAÇÃO</p><h2 id="contact-title" className="mt-3 text-4xl font-extrabold tracking-tight sm:text-5xl">Fale com a oficina</h2><p className="mt-5 max-w-md text-base leading-relaxed text-muted-foreground">Consulte valores, testes, peças e reparos pelo WhatsApp ou telefone.</p><div className="mt-7 flex flex-wrap items-center gap-4"><a href={askGeneral} target="_blank" rel="noopener noreferrer" className={buttonVariants({ size: "lg" })}><WhatsAppIcon /> Chamar no WhatsApp</a><a href="tel:+5561981620367" className="font-bold text-primary hover:underline">Ligar agora</a></div></div>
+          <div><h2 id="contact-title" className="text-4xl font-extrabold tracking-tight sm:text-5xl">Fale com a oficina</h2><p className="mt-5 max-w-md text-base leading-relaxed text-muted-foreground">Consulte valores, testes, peças e reparos pelo WhatsApp ou telefone.</p><div className="mt-7 flex flex-wrap items-center gap-4"><a href={askGeneral} target="_blank" rel="noopener noreferrer" className={buttonVariants({ size: "lg" })}><WhatsAppIcon /> Chamar no WhatsApp</a><a href="tel:+5561981620367" className="font-bold text-primary hover:underline">Ligar agora</a></div></div>
           <Card id="endereco" className="contact-card"><CardHeader><CardTitle><h3 className="text-xl font-extrabold">Endereço e telefone</h3></CardTitle></CardHeader><CardContent className="flex flex-col gap-5"><div><p className="detail-label">TELEFONE / WHATSAPP</p><a href="tel:+5561981620367" className="text-xl font-bold hover:text-primary">(61) 98162-0367</a></div><Separator /><div><p className="detail-label">ENDEREÇO</p><address className="text-lg font-bold not-italic">Setor de Expansão Econômica, Q 1 - DNOCS<br />Brasília - DF, 73000-000</address><a href={mapsRoute} target="_blank" rel="noopener noreferrer" className={cn(buttonVariants({ size: "lg" }), "route-link mt-4 w-fit")}><MapPin aria-hidden="true" />Traçar rota<ArrowUpRight aria-hidden="true" data-icon="inline-end" /><span className="sr-only"> (abre em nova aba)</span></a></div></CardContent></Card>
         </div>
       </section>
